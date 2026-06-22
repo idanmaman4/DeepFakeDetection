@@ -1,0 +1,10 @@
+.briefing/
+
+# Dataset — Google DFD (Deep Fake Detection)
+DFD_original sequences/
+DFD_manipulated_sequences/
+**.pyc
+__pycache__/*.pyc
+face_crops/**
+preprocessed_multicrop/**
+xception_features/**
