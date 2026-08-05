@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scoop Shop — Ice Cream Ordering</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-icon">🍦</span>
+      <h1>Scoop Shop</h1>
+    </div>
+    <button id="cart-toggle" class="cart-toggle" aria-label="Open cart">
+      🛒 <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Handcrafted flavors, made fresh daily</h2>
+      <p>Pick a flavor, choose your size, add to your order.</p>
+    </section>
+
+    <section class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="classic">Classic</button>
+      <button class="filter-btn" data-filter="fruity">Fruity</button>
+      <button class="filter-btn" data-filter="indulgent">Indulgent</button>
+      <button class="filter-btn" data-filter="vegan">Vegan</button>
+    </section>
+
+    <section class="menu" id="menu"></section>
+  </main>
+
+  <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your Order</h2>
+      <button id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-summary">
+      <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+      <div class="cart-row"><span>Tax (8%)</span><span id="cart-tax">$0.00</span></div>
+      <div class="cart-row total"><span>Total</span><span id="cart-total">$0.00</span></div>
+      <button id="checkout-btn" class="checkout-btn" disabled>Checkout</button>
+    </div>
+  </aside>
+  <div id="cart-backdrop" class="cart-backdrop"></div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
